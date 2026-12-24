@@ -1,0 +1,87 @@
+{
+  "run_tag": "run6",
+  "recorded_at_utc": "2026-12-21T17:20:13.3383746Z",
+  "backend": "dashscope-deepseek-v4.1-flash-1214",
+  "requested_model": "deepseek-v4.1-flash-1214",
+  "seeds": [
+    7,
+    31,
+    127,
+    2027
+  ],
+  "text_normalization": "UTF-8 text files use LF line endings; SHA-256 hashes apply to the checked-out canonical bytes.",
+  "files": [
+    {
+      "path": "poc/llm_client.py",
+      "bytes": 13870,
+      "sha256": "c35dbc7eb3ef026a118231fca0f956356dddad0c22046ba107e32db5f4a558f1"
+    },
+    {
+      "path": "poc/config.py",
+      "bytes": 3359,
+      "sha256": "11de701fe6c9acaf97c3a87829f0f8a809a33f2d383e74c7e2f948d4e5f80a96"
+    },
+    {
+      "path": "poc/experiment.py",
+      "bytes": 20844,
+      "sha256": "ae92a85fa62f638e29ba71c3005c945fd84ffed9a44eb0f80e8ff5f7783718f5"
+    },
+    {
+      "path": "poc/experiment_strands.py",
+      "bytes": 7935,
+      "sha256": "93e4549d58b868fb006186efbae4fe0da58a77e3383ba99c36965800bc9a9969"
+    },
+    {
+      "path": "poc/experiment_uci.py",
+      "bytes": 7175,
+      "sha256": "bfbce46abaa4115baf6f6f14f0287607f3852400847df49ddc1fd382eeda1eb8"
+    },
+    {
+      "path": "poc/experiment_sml2010.py",
+      "bytes": 6604,
+      "sha256": "2cc7cebb17ffe97ca3d7451d499f217223a91d00b0dcd162730f34817e15e3f2"
+    },
+    {
+      "path": "poc/experiment_steel.py",
+      "bytes": 6583,
+      "sha256": "7ceded6583843a9e10635b9e74ae227930444d6ab4273a9f0be73d87e52c49df"
+    },
+    {
+      "path": "poc/experiment_airquality.py",
+      "bytes": 6576,
+      "sha256": "6b760f3babdaa5fc335d104e2d1a108ac64e1d48041c91d9a5a18d780b3cecd8"
+    },
+    {
+      "path": "poc/distiller.py",
+      "bytes": 27999,
+      "sha256": "8a5e2255a64618ef10a3cae4f0436f0f2cb94ff476f9bd8c8bb69d5b644e9e76"
+    },
+    {
+      "path": "poc/rule_engine.py",
+      "bytes": 17934,
+      "sha256": "010903573d5864f98d8fbd48ba07cc0e1a8bb7068e460db0e2dbb7bf38f8a5c5"
+    },
+    {
+      "path": "poc/rule_generalizer.py",
+      "bytes": 31646,
+      "sha256": "43faaec149054bfc57172e9e5b3fdb252cd9113e084df194b004ec047b2846c0"
+    },
+    {
+      "path": "poc/baselines.py",
+      "bytes": 47005,
+      "sha256": "e855eb9d792bd97a45846eb7127e726942c2b4a275c518ed6ba7ca090bd968c1"
+    },
+    {
+      "path": "poc/run_5x.py",
+      "bytes": 13076,
+      "sha256": "0c5c3305a766e6799695cc9baa37871e6d23daa128c0100850c063c9663fa96a"
+    },
+    {
+      "path": "poc/teacher_replay.py",
+      "bytes": 18190,
+      "sha256": "b21b4781e549353a7e73835d3f7e1d5989e7603033fa1e0138df1690690dd97f"
+    }
+  ],
+  "manifest_updated_at_utc": "2026-12-24T07:45:00Z",
+  "backward_compatible_updates": "2026-12-24: added default-enabled ablation switches to distiller.py, rule_engine.py, and rule_generalizer.py; run6 online defaults are unchanged, and hashes were refreshed after LF normalization."
+}

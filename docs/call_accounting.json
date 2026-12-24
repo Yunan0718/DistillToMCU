@@ -1,0 +1,16 @@
+{
+  "updated_at_utc": "2026-12-24T06:30:00Z",
+  "definition": "real cloud model calls across reported protocols; reused responses are not double-counted",
+  "components": {
+    "prospective_online_cohorts": {"total": 16016, "run5": 8370, "run6": 7646},
+    "provider_and_confidence_audits": {"total": 552, "provider_parity": 324, "rule_stratified_confidence_audit": 228},
+    "same_data_cross_teacher": {"total": 806},
+    "teacher_replay_60_snapshot": {"total": 3240, "protocol": "9 datasets x 60 snapshots x 6 calls"},
+    "uci_extended_replay_480": {"total": 8640, "protocol": "3 seeds x 480 snapshots x 6 calls"},
+    "scripted_cross_model_pairing": {"total": 322},
+    "event_weighted_steady_state_audit": {"total": 4194, "reused_events": 30, "reused_calls_not_counted": 90, "new_events": 1398, "calls_per_new_event": 3}
+  },
+  "prior_total": 29576,
+  "added_new_calls": 4194,
+  "reported_total": 33770
+}
